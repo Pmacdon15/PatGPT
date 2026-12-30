@@ -19,3 +19,8 @@ local.properties
 /app/src/main/res/values-w600dp/
 /app/src/main/res/values-w1240dp/
 environment.xml
+
+# Built APKs / release output (may contain build-time secrets)
+/app/release/
+*.apk
+*.aab
